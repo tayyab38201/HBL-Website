@@ -203,7 +203,7 @@ DELETE /api/applications/:id                  # Withdraw application (auth requi
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/hbl-website-clone.git
+git clone https://github.com/tayyab38201/HBL-Website.git
 cd hbl-website-clone
 ```
 
@@ -217,7 +217,10 @@ Create `.env` file:
 ```env
 PORT=5000
 MONGODB_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret_key
+JWT_SECRET=12345
+NODE_ENV=development
+ADMIN_SEED_EMAIL=admin@hbl.com
+ADMIN_SEED_PASSWORD=123456
 ```
 
 Start backend:
@@ -236,7 +239,7 @@ npm run dev
 First register a normal user, then run:
 ```bash
 cd hbl-backend
-node promote-admin.js your@email.com
+node promote-admin.js admin@hbl.com
 ```
 
 ---
